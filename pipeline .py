@@ -76,3 +76,7 @@ print(f"Most expensive coin : {df.loc[df['current_price'].idxmax(), 'name']} →
 print(f"Biggest 24h gainer  : {df.loc[df['price_change'].idxmax(), 'name']} → {df['price_change'].max():.2f}%")
 print(f"Biggest 24h loser   : {df.loc[df['price_change'].idxmin(), 'name']} → {df['price_change'].min():.2f}%")
 print(f"Total market cap    : ₹{df['market_cap'].sum():,.0f}")
+print("\n--- ADDITIONAL INSIGHTS ---")
+print(f"Coins analyzed     : {len(df)}")
+print(f"Average price      : ₹{df['current_price'].mean():,.0f}")
+print(f"Total volume       : ₹{df['market_cap'].sum():,.0f}")
